@@ -13,4 +13,9 @@ Simple calculator on Python. A calculator which performs the basic operations. T
 ### How to Download?
 https://github.com/aditijangr/Calculator-Project.wiki.git
 ***
+## Meet the Team
+ * Aditi Jangra <br>             Gurugram
+ * Rudransh Aggarawal   <br>     Delhi     
+ * Ashwani                  <br>  Gurugram 
+
 
